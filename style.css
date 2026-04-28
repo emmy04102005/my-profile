@@ -1,0 +1,98 @@
+
+/* --- CONFIGURATION GÉNÉRALE --- */
+body {
+    background-color: #FFF8F0; /* Couleur du fond de la page */
+    color: #C08552;            /* Couleur du texte par défaut */
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 20px;
+    margin: 0;
+}
+
+/* --- TITRES --- */
+h1, h2, h3 {
+    font-family: "Saira Stencil One", sans-serif; /* Police spéciale pour les titres */
+}
+
+h1 {
+    color: #4B2E2B;     /* Couleur du titre principal */
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 40px;
+}
+
+h2 {
+    color: #8C5A3C;     /* Couleur des titres de sections */
+    font-size: 30px;
+    font-weight: 500;
+}
+
+/* --- LIENS ET BOUTONS --- */
+a {
+    color: #6B72E1;
+    text-decoration: none;
+    transition: 0.3s;   /* Pour une animation douce */
+}
+
+a:hover {
+    color: black;
+}
+
+.btn-blue {
+    background-color: red; /* Tu peux changer 'red' par un code HEXA comme #1DA1F2 */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.btn-blue:hover {
+    background-color: black;
+    color: yellow;
+}
+
+/* --- MISE EN PAGE (LAYOUT) --- */
+.container {
+    width: 760px;       /* Largeur du site sur ordinateur */
+    margin: 20px auto;  /* Centre le site horizontalement */
+}
+
+/* Adaptabilité pour mobiles (Responsive) */
+@media (max-width: 850px) { .container { width: 630px; } }
+@media (max-width: 680px) { .container { width: 400px; } }
+
+/* Style des "Cartes" blanches */
+.card-white {
+    background: white;                        
+    padding: 30px;                            
+    border-radius: 5px;                  
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+    margin: 20px 0;
+    text-align: left;
+}
+
+#introduction {
+    text-align: center; /* Centre le texte seulement pour l'intro */
+}
+
+.img-circle {
+    border-radius: 50%; /* Rend l'image ronde */
+    object-fit: cover;
+}
+
+/* Icônes réseaux sociaux */
+.list-inline {
+    list-style: none;
+    padding: 0;
+}
+
+.list-inline i {
+    font-size: 30px;
+    color: rgb(200, 200, 200);
+}
+
+.list-inline i:hover {
+    color: #E1306C; /* Couleur Instagram au survol */
+}
